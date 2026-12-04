@@ -4,14 +4,14 @@
   <p><strong>Сборка и проверка экспериментальных RenderDragon/Vulkan-материалов Minecraft Bedrock для Nintendo Switch.</strong></p>
 </div>
 
-> **Честный статус:** MSS создаёт и структурно проверяет `Vulkan material.bin`, но не может автоматически подтвердить изображение на консоли. Статус `hardware-verified` появляется только после controlled hardware test с вашей Switch. Публичная проблема с Vulkan texture sampler остаётся известным риском. [1]
+> **Статус проверки:** MSS создаёт и структурно проверяет `Vulkan material.bin`, но не может автоматически подтвердить результат на консоли. Проверить работу можно только контролируемым тестом на вашей Switch. Публичная проблема с Vulkan texture sampler остаётся известным риском. [1]
 
 ## Что поддерживается
 
 | Возможность | Результат |
 |---|---|
 | Lazurite + `bgfx-mcbe shaderc` | Сборка `material.bin` профиля `switch` с платформой `Vulkan`. |
-| User-owned baseline | Сравнение имени, format version, платформы, стадий и вариантов до установки. |
+| Локальный baseline пользователя | Сравнение имени, format version, платформы, стадий и вариантов до установки. |
 | `overlay extract` / `overlay apply` | Извлечение baseline из локального RomFS-дампа и создание дерева LayeredFS. |
 | GitHub Actions | Python-тесты и `smoke-build-only` артефакты без игровых файлов. |
 
@@ -82,6 +82,7 @@ PYTHONPATH=src python3 -m compileall -q src scripts tests
 ```
 
 Проект не связан с Mojang, Microsoft, Nintendo или Atmosphère-NX. Используйте только законно полученные файлы своей игры; не публикуйте ключи, RomFS-дампы или ванильные `material.bin`.
+Код распространяется по лицензии [MIT](LICENSE).
 
 ## References
 
@@ -90,13 +91,13 @@ PYTHONPATH=src python3 -m compileall -q src scripts tests
 
 <!--RYAZHENKA-ECOSYSTEM-->
 
-## 🥛 Экосистема Ryazhenka
+## Экосистема Ryazhenka
 
 [![Ryazhenka CFW](https://img.shields.io/badge/Ryazhenka-CFW-c55a2b?style=for-the-badge&logo=nintendoswitch&logoColor=white)](https://github.com/Dimasick-git/Ryzhenka)
 [![экосистема все проекты](https://img.shields.io/badge/%D1%8D%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%B2%D1%81%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-3e6b48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dimasick-git/Ryzhenka#-экосистема)
 [![Telegram сообщество](https://img.shields.io/badge/Telegram-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ryazhenkacfw)
 
-**Minecraft Shader Studio** — часть **Ryazhenka CFW**, раздел «🎬 Приложения».
+**Minecraft Shader Studio** — часть **Ryazhenka CFW**, раздел «Приложения».
 
 - Карта связей и все проекты — в [хабе Ryzhenka](https://github.com/Dimasick-git/Ryzhenka#-экосистема).
 
