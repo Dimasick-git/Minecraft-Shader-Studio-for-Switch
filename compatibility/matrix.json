@@ -1,13 +1,19 @@
 {
   "schema": 1,
   "rolling": {
-    "minecraft_bedrock": "1.26.60",
+    "minecraft_bedrock": "1.26.70",
     "atmosphere": "1.12.2",
-    "checked_at": "2026-11-11T03:37:07.746484+00:00",
+    "checked_at": "2026-12-09T02:59:27.329351+00:00",
     "policy": "latest-detected, fail-closed-until-verified",
     "build_id": "UNKNOWN"
   },
   "targets": [
+    {
+      "minecraft": "1.26.70",
+      "atmosphere_min": "1.12.2",
+      "status": "detected",
+      "notes": "Automatically detected via GitHub Actions"
+    },
     {
       "minecraft": "1.26.60",
       "atmosphere_min": "1.12.1",
